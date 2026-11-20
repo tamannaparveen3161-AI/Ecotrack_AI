@@ -2,7 +2,7 @@
 
 **Live app**: https://ecotrack-ai-beta.vercel.app/
 
-Build a premium, modern, animated web application called “EcoTrack AI”.
+Build a premium, modern, animated web application called “EcoTrack AI”.      
 
 
 
