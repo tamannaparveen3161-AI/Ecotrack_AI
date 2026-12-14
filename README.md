@@ -1002,20 +1002,20 @@ recommendations
 
 goals
 
-challenges
+challenges 
 
-achievements
+achievements 
 
-campus_analytics
+campus_analytics 
 
 
 
-Use proper relationships.
+Use proper relationships. 
 
 
 
 Do not store unnecessary precise location history.
-
+  
 
 
 Allow users to delete their personal data.
