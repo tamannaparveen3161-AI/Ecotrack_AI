@@ -12,9 +12,9 @@ EcoTrack AI is an AI-powered campus carbon intelligence platform. It helps stude
 
 
 
-IMPORTANT: 
+IMPORTANT:    
 
-Do NOT use fake/random data as the primary source of user information.
+Do NOT use fake/random data as the primary source of user information. 
 
 The application architecture must be ready to use real user data and real APIs.
 
