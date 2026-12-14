@@ -12,7 +12,7 @@ EcoTrack AI is an AI-powered campus carbon intelligence platform. It helps stude
 
 
 
-IMPORTANT:
+IMPORTANT: 
 
 Do NOT use fake/random data as the primary source of user information.
 
