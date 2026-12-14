@@ -818,7 +818,7 @@ Examples:
 
 - Reduce transport emissions
 
-- Reduce electricity consumption
+- Reduce electricity consumption 
 
 - Reduce waste
 
